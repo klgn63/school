@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>화면구현 실습</title>
+
+    <style>
+  @keyframes flash {
+    0% { background-color: rgb(0, 251, 255); font-size : 21px; } 
+    25% { background-color: rgb(0, 106, 255); font-size : 20px;} 
+    50% { background-color: rgb(255, 0, 187); font-size : 19px;}
+    75% { background-color: rgb(255, 0, 0); font-size : 20px;} 
+    100% { background-color: rgb(255, 255, 0); font-size : 21px;} 
+  }
+
+    @keyframes flash2 {
+    0% { background-color: rgb(0, 0, 0); } 
+    25% { background-color: rgb(204, 204, 204); } 
+    50% { background-color: rgb(137, 128, 136); font-size : 20px;}
+    75% { background-color: rgb(1, 6, 76); } 
+    100% { background-color: rgb(5, 8, 31); font-size : 21px;} 
+  }
+
+      @keyframes flash_red  {
+    0% {background-color: rgb(243, 159, 159);} 
+    25% {background-color: rgb(247, 68, 68);} 
+    50% {background-color: rgb(248, 1, 1);}
+    75% {background-color: rgb(255, 60, 0);} 
+    100% {background-color: rgb(103, 104, 110);} 
+  }
+
+    @keyframes flash_text {
+    0% {  color: rgb(255, 0, 0);  font-size : 35px;} 
+    25% { color: rgb(238, 255, 0);  font-size : 36px;} 
+    50% { color: rgb(0, 255, 81);  font-size : 34px;}
+    75% { color: rgb(17, 0, 255);  font-size : 36px;} 
+    100% { color: rgb(230, 0, 255);  font-size : 35px;} 
+  }
+ @keyframes text {
+    0% {  font-size : 30px;} 
+    25% { font-size : 31px;} 
+    50% {  font-size : 29px;}
+    75% { font-size : 31px;} 
+    100% {  font-size : 29px;} 
+  }
+
+
+  .bl {
+    animation: flash 0.1s infinite; 
+    font-weight: bold;
+  }
+ .bl2 {
+    animation: flash 0.2s infinite; 
+    font-weight: bold;
+  }
+ .bl3 {
+    animation: flash2 0.15s infinite; 
+    font-weight: bold;
+  }
+ .bl4 {
+    animation: flash 0.3s infinite; 
+    font-weight: bold;
+  }
+.bl5 {
+    animation: flash_red 0.2s infinite; 
+    font-weight: bold;
+  }
+.bl6 {
+    animation: flash_text 0.2s infinite; 
+    font-weight: bold;
+  }
+</style>
+</head>
+<body>
+        <h1 span class="bl6"> /o/ -- ☆소마고 시간표☆ -- \o\ </h1>
+        <h1 span class="bl6"> !즉시 무료 다운로드! </h1>
+        <label style="font-size: 30px";> 개인정보 탈취 동의 <input type = "checkbox" name="d" checked size="30px"> </label>
+        <label style="font-size: 20px";> 무료 VPN 설치 동의 <input type = "checkbox" name="d" checked size="20px"> </label>
+        <label> <input type = "text" placeholder="돈을 강탈하기 위해 계좌번호 입력" style="font-size: 30px;"> </label>
+
+
+       <table border="1"; style = "font-size : 30px;">
+        <tr>
+         <th> 교시 </th>   
+         <th span class="bl3"> 월요일 </th>
+         <th span class="bl3"> 화요일 </th>  
+         <th span class="bl2"> 수요일 </th> 
+         <th span class="bl2"> 목요일 </th> 
+         <th span class="bl5"> 금요일 </th> 
+        </tr>
+        <tr>
+            <th span class="bl"> 1교시 </th>   
+            <th span class="bl4"> 과학 </th>
+            <th rowspan="3"; span class="bl3"> 프로 </th>
+            <th span class="bl3"> 영어B </th>
+            <th span class="bl3"> 수학 </th>
+            <th span class="bl5"> 과학 </th>
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 2교시 </th>   
+            <th span class="bl5"> 영어A </th>
+            <th span class="bl4"> 컴그 </th>
+            <th span class="bl5"> 컴구 </th>
+            <th span class="bl4"> 체육 </th>
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 3교시 </th>   
+            <th span class="bl4"> 컴그 </th>
+            <th span class="bl4"> 컴그 </th>
+            <th span class="bl4"> 사회 </th>
+            <th rowspan="2"; span class="bl5"> 자구 </th>
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 4교시 </th>   
+            <th span class="bl4"> 수학 </th>
+            <th span class="bl2"> 체육 </th>
+            <th span class="bl4"> 사회 </th>
+            <th span class="bl4"> 영어A </th>
+           </tr>
+        <tr>
+            <th colspan="6"; span class="bl"; span class="text"> 점심시간 </th>   
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 5교시 </th>   
+            <th span class="bl5"> 진독 </th>
+            <th rowspan="2"; span class="bl4"> 자구 </th>
+            <th span class="bl5"> 과학 </th>
+            <th rowspan="3"; span class="bl4"> 프로 </th>
+            <th rowspan="2"; span class="bl4"; span class="text"> CA </th>
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 6교시 </th>   
+            <th span class="bl2"; span class="text"> 컴구 </th>
+            <th span class="bl4"> 수학 </th>
+           </tr>
+        <tr>
+            <th span class="bl"; span class="text"> 7교시 </th>   
+            <th span class="bl2"> 사회 </th>
+            <th colspan="2"; span class="bl4"> ☆자습☆ </th>
+            <th span class="bl4"> 귀가 </th>
+           </tr>
+         <tr>
+            <th span class="bl3"> 8교시 </th>   
+            <th rowspan="2"; span class="bl4"; span class="text"> SQL </th>
+            <th rowspan="2"; span class="bl5"> ☆화면구현☆ </th>
+            <th rowspan="2"; span class="bl4"; span class="text"> 개발자환경 </th>
+            <th rowspan="2"; span class="bl"> TOEIC </th>
+           </tr>
+        <tr>
+            <th span class="bl3"> 9교시 </th>   
+           </tr> 
+        <tr> 
+            <th span class="bl"; colspan="6"> 저녁시간 </th>
+           </tr>
+        <tr>
+            <th> 10교시 </th>   
+            <th rowspan="2"; span class="bl"> SQL </th>
+            <th rowspan="2"; span class="bl3"> ☆화면구현☆ </th>
+            <th rowspan="2"; span class="bl"> TOEIC </th>
+            <th rowspan="2"; span class="bl4"> 개발자환경 </th>
+           </tr>
+         <tr>
+            <th span class="bl"> 11교시 </th>   
+           </tr> 
+        
+    </table>
+    
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<style> 
+
+      @keyframes flash_red  {
+    0% {background-color: rgb(223, 243, 4);} 
+    25% {background-color: rgb(247, 68, 68);} 
+    50% {background-color: rgb(26, 26, 205);}
+    75% {background-color: rgb(255, 60, 0);} 
+    100% {background-color: rgb(103, 104, 110);} 
+  }
+
+    @keyframes flash_text {
+    0% {  color: rgb(255, 0, 0);  font-size : 35px;} 
+    25% { color: rgb(238, 255, 0);  font-size : 36px;} 
+    50% { color: rgb(0, 255, 81);  font-size : 34px;}
+    75% { color: rgb(17, 0, 255);  font-size : 36px;} 
+    100% { color: rgb(230, 0, 255);  font-size : 35px;} 
+  }
+
+.bl {
+    animation: flash_red 0.2s infinite; 
+    font-weight: bold;
+  }
+.blt {
+    animation: flash_text 0.2s infinite; 
+    font-weight: bold;
+  }
+</style>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 span class="blt"> 소마고 무료 안전 베팅</h1>
+    <h1 span class="blt"> 아래에서 완전 무료 가입!</h1>
+    <form>
+        <fieldset>
+            <legend style="font-size: larger;"> 즉시 무료 가입 </legend>  
+            <ul style="font-size: larger;"> 
+                <li> 아이디 <input placeholder="아이디를 입력하세요"> </li>
+                <li> <label> 비밀번호 <input laceholder="적기쉽게 5자리 이하로 입력하세요" type="password" mexlength="5"></label> </li>
+                <li> 이메일 <input placeholder="이메일을 입력하세요"> </li>
+                <li> 이메일 암호 <input placeholder="이메일을 입력하세요"> </li>
+                <li> 거주지 주소 <input placeholder="현재 거주지를 입력하세요"> </li>
+                <li> 현관 암호 <input placeholder="현관 암호를 입력하세요"> </li>
+                <li> 계좌번호 <input placeholder="가장 돈이 많은 계좌를 입력하세요"> </li>
+                <li> 계죄 암호 <input placeholder="필수 입력"> </li>
+
+            </ul>
+
+        </fieldset>
+         
+
+        <fieldset>
+            <legend style="font-size: larger;"> !!!필수 동의 사항!!! </legend>
+            <label> 개인정보 탈취및 2차 배포 동의<input type="radio" checked> </label>
+            <br>
+            <label> 주거지 방문 동의 <input type="radio" checked> </label>
+            <br>
+            <label> 광고성 메일 수신 동의<input type="radio" checked> </label>
+            <label> 비동의 <input type="radio" disabled> </label>
+
+
+        </fieldset>
+        <button onmouseover="document.body.style.backgroundColor='red'"
+             onmouseout="document.body.style.backgroundColor=''" 
+             onclick="window.open('https://www.bet365.com/')"> 가입
+        </button>
+
+         <fieldset>
+            <legend style="font-size: larger;"> 가입자 특별 혜택(4중 1택) </legend>
+            <label> 당근 100g <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 주거지 방문 <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 광고성 메일 수신 <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 소말리아 해적 체험 <input type="checkbox" name="s"> </label>
+
+
+        </fieldset>
+
+
+
+
+
+    </form>
+    
+</body>
+</html>
