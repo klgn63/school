@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<style> 
+
+    @keyframes flash_text {
+    0% {  color: rgb(255, 0, 0);  font-size : 35px;} 
+    25% { color: rgb(238, 255, 0);  font-size : 36px;} 
+    50% { color: rgb(0, 255, 81);  font-size : 34px;}
+    75% { color: rgb(17, 0, 255);  font-size : 36px;} 
+    100% { color: rgb(230, 0, 255);  font-size : 35px;} 
+  }
+
+.bl {
+    animation: flash_red 0.2s infinite; 
+    font-weight: bold;
+  }
+.blt {
+    animation: flash_text 0.2s infinite; 
+    font-weight: bold;
+  }
+</style>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 span class="blt"> 무료 안전 베팅</h1>
+    <h1 span class="blt"> 아래에서 완전 무료 가입!</h1>
+    <form>
+        <fieldset>
+            <legend style="font-size: larger;"> 즉시 무료 가입 </legend>  
+            <ul style="font-size: larger;"> 
+                <li> 아이디 <input placeholder="아이디를 입력하세요"> </li>
+                <li> <label> 비밀번호 <input laceholder="적기쉽게 5자리 이하로 입력하세요" type="password" mexlength="5"></label> </li>
+                <li> 이메일 <input placeholder="이메일을 입력하세요"> </li>
+                <li> 이메일 암호 <input placeholder="이메일을 입력하세요"> </li>
+                <li> 거주지 주소 <input placeholder="현재 거주지를 입력하세요"> </li>
+                <li> 현관 암호 <input placeholder="현관 암호를 입력하세요"> </li>
+                <li> 계좌번호 <input placeholder="가장 돈이 많은 계좌를 입력하세요"> </li>
+                <li> 계죄 암호 <input placeholder="필수 입력"> </li>
+
+            </ul>
+
+        </fieldset>
+         
+
+        <fieldset>
+            <legend style="font-size: larger;"> !!!필수 동의 사항!!! </legend>
+            <label> 개인정보 탈취및 2차 배포 동의<input type="radio" checked> </label>
+            <br>
+            <label> 주거지 방문 동의 <input type="radio" checked> </label>
+            <br>
+            <label> 광고성 메일 수신 동의<input type="radio" checked> </label>
+            <label> 비동의 <input type="radio" disabled> </label>
+
+
+        </fieldset>
+        <button onmouseover="document.body.style.backgroundColor='red'"
+             onmouseout="document.body.style.backgroundColor=''" 
+             onclick="window.open('https://www.bet365.com/')"> 가입
+        </button>
+
+         <fieldset>
+            <legend style="font-size: larger;"> 가입자 특별 혜택(4중 1택) </legend>
+            <label> 당근 100g <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 주거지 방문 <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 광고성 메일 수신 <input type="checkbox" name="s"> </label>
+            <br>
+            <label> 소말리아 해적 체험 <input type="checkbox" name="s"> </label>
+
+
+        </fieldset>
+
+    <label> 알게된 경로 
+      <select size="3">
+        <option > 광고 </option>
+        <option > 협박 </option>
+        <option > 그냥 </option>
+        <option > 돈벌려고 </option>
+
+    </label>  
+
+
+
+
+
+    </form>
+    
+</body>
+</html>
